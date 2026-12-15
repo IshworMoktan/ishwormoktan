@@ -1,5 +1,74 @@
-<img src="./assets/hero.svg" width="100%" alt="Ishwor Tamang, Team Lead for Web and Analytics. 20+ live websites and web apps, a team of 9, and a 400% conversion boost." />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+  <title id="t">Ishwor Tamang, Team Lead, Web and Analytics</title>
+  <desc id="d">A mountain ridge drawn as a chart, with peaks marking 20+ live sites, a team of 9 and a 400% conversion boost.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14162E"/>
+      <stop offset="1" stop-color="#34305F"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5A524" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#14162E" stop-opacity=".9"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="420" rx="20"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .name { font-size: 64px; font-weight: 800; fill: #FFFFFF; letter-spacing: -1.5px; }
+    .role { font-size: 25px; font-weight: 600; fill: #F5A524; }
+    .place { font-size: 19px; fill: #C3C5E0; }
+    .num { font-size: 38px; font-weight: 800; fill: #FFFFFF; text-anchor: middle; }
+    .cap { font-size: 16px; fill: #D5D6EA; text-anchor: middle; }
+    .ridge { stroke-dasharray: 1; animation: draw 2.4s ease-out both; }
+    .p1, .p2, .p3, .fill { animation: show .6s ease-out both; }
+    .p1 { animation-delay: .8s; }
+    .p2 { animation-delay: 1.4s; }
+    .p3 { animation-delay: 2s; }
+    .fill { animation-delay: 1.8s; animation-duration: 1.2s; }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .ridge, .p1, .p2, .p3, .fill { animation: none; }
+    }
+  </style>
 
+  <g clip-path="url(#card)">
+    <rect width="1200" height="420" fill="url(#sky)"/>
+
+    <g stroke="#FFFFFF" stroke-opacity=".07">
+      <path d="M0 105H1200M0 210H1200M0 315H1200"/>
+    </g>
+
+    <path fill="#FFFFFF" fill-opacity=".06"
+      d="M0 350L120 300L190 325L320 262L400 305L540 245L620 290L800 190L880 240L1100 130L1200 190V420H0Z"/>
+
+    <path class="fill" fill="url(#rock)"
+      d="M0 392L80 360L130 374L230 330L285 352L350 318L385 328L440 296L500 336L550 318L600 342L665 268L690 274L730 232L790 290L830 272L880 300L950 200L975 208L1020 150L1080 226L1115 212L1200 280V420H0Z"/>
+
+    <path class="ridge" pathLength="1" fill="none" stroke="#F5A524" stroke-width="4" stroke-linejoin="round"
+      d="M0 392L80 360L130 374L230 330L285 352L350 318L385 328L440 296L500 336L550 318L600 342L665 268L690 274L730 232L790 290L830 272L880 300L950 200L975 208L1020 150L1080 226L1115 212L1200 280"/>
+
+    <text class="name" x="60" y="104">Ishwor Tamang</text>
+    <text class="role" x="63" y="146">Team Lead, Web and Analytics</text>
+    <text class="place" x="63" y="178">Lalitpur, Nepal</text>
+
+    <g class="p1">
+      <circle cx="440" cy="296" r="7" fill="#FFFFFF"/>
+      <text class="num" x="440" y="250">20+</text>
+      <text class="cap" x="440" y="274">live websites and web apps</text>
+    </g>
+    <g class="p2">
+      <circle cx="730" cy="232" r="7" fill="#FFFFFF"/>
+      <text class="num" x="730" y="186">9</text>
+      <text class="cap" x="730" y="210">people on the team I lead</text>
+    </g>
+    <g class="p3">
+      <circle cx="1020" cy="150" r="7" fill="#FFFFFF"/>
+      <text class="num" x="1020" y="104">400%</text>
+      <text class="cap" x="1020" y="128">conversion boost, AI mock test</text>
+    </g>
+  </g>
+</svg>
 <br />
 
 ### I build web and mobile products, then measure whether they work.
