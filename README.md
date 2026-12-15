@@ -24,7 +24,7 @@ I lead a 9-person web and analytics team at **Mayahold Group of Companies** in N
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://nearif.com">Nearif</a></h3>
-      <p>Local business directory with order management and a mobile app.</p>
+      <p>Business solution app  with order management and a mobile app.</p>
       <p><code>Next.js</code> <code>Express</code></p>
     </td>
   </tr>
