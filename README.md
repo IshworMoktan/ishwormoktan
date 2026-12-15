@@ -1,26 +1,103 @@
-<h1 align="center">Hi 👋, I'm Ishwor Tamang</h1>
-<h3 align="center">A passionate software developer from Nepal</h3>
+<img src="./assets/hero.svg" width="100%" alt="Ishwor Tamang, Team Lead for Web and Analytics. 20+ live websites and web apps, a team of 9, and a 400% conversion boost." />
 
+<br />
 
+### I build web and mobile products, then measure whether they work.
 
-- 🔭 I’m currently working on **Hamro TOPIK Test (Side hustle)**
+I lead a 9-person web and analytics team at **Mayahold Group of Companies** in Nepal. My work covers application architecture, WordPress and plugin development, cross-platform apps, and the data pipelines that marketing teams rely on.
 
-- 🌱 I’m currently learning **AWS**
-
-- 👯 I’m looking to collaborate on **Hamro TOPIK Test**
-
-- 💬 Ask me about **Mobile app development**
-
-- 📫 How to reach me **ishwortamang980@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="[https://linkedin.com/in/ishwor moktan](https://www.linkedin.com/in/ishwor-moktan-a6922019b/)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ishwor moktan" height="30" width="40" /></a>
-<a href="[https://fb.com/ishwor moktan](https://www.facebook.com/Deceibhra/)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Ishwor Moktan" height="30" width="40" /></a>
-<a href="https://instagram.com/_m_o_k_t_a_n_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_m_o_k_t_a_n_" height="30" width="40" /></a>
-<a href="[https://www.youtube.com/c/ishwormoktan](https://www.youtube.com/channel/UCNVDOrPFl3fQ5-v5Tt_DikQ)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="ishwormoktan" height="30" width="40" /></a>
+<p>
+  <a href="https://ishwortamang.com.np"><img src="https://img.shields.io/badge/Website-F5A524?style=for-the-badge&logo=googlechrome&logoColor=14162E" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/ishwor-tamang-a6922019b/"><img src="https://img.shields.io/badge/LinkedIn-14162E?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:ishwortamang980@gmail.com"><img src="https://img.shields.io/badge/Email-14162E?style=for-the-badge&logo=gmail&logoColor=F5A524" alt="Email" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<br />
 
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://ptehub.net">PTE Hub</a></h3>
+      <p>AI-powered PTE preparation and mock test system.</p>
+      <p><code>Laravel</code> <code>PHP</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://nearif.com">Nearif</a></h3>
+      <p>Local business directory with order management and a mobile app.</p>
+      <p><code>Next.js</code> <code>Express</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CCLHUB</h3>
+      <p>NAATI course platform with an LMS, plus AI voice analysis and scoring.</p>
+      <p><code>WordPress</code> <code>Laravel</code> <code>PHP</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://royalpalaceakron.com">Royal Palace Akron</a></h3>
+      <p>Event booking and ticket sales.</p>
+      <p><code>Next.js</code> <code>Firebase</code> <code>PHP</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Euroquip</h3>
+      <p>Ecommerce platform for industrial products.</p>
+      <p><code>nopCommerce</code> <code>MSSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Infinity Construction</h3>
+      <p>Company website for a construction business.</p>
+      <p><code>Next.js</code> <code>Firebase</code></p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+## Tools I use
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,js,html,css,flutter,dart,firebase,python,django,php,laravel,wordpress&theme=dark&perline=13" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,js,html,css,flutter,dart,firebase,python,django,php,laravel,wordpress&theme=light&perline=13" alt="Next.js, React, JavaScript, HTML, CSS, Flutter, Dart, Firebase, Python, Django, PHP, Laravel, WordPress" />
+</picture>
+
+**Analytics and marketing:** Tableau, marketing data pipelines, Google Search ads, Meta ads
+
+<br />
+
+## Experience
+
+**Team Lead, Web and Analytics** · Mayahold Group of Companies<br />
+<sub>Dec 2023 – Present</sub>
+
+- Lead a team of 9 and have worked on 20+ live websites and web apps
+- Delivered an AI mock test module that helped raise user conversion by 400%
+- Maintain the data pipeline used by the marketing team
+
+**Flutter and WordPress Developer** · Mediaholic Pvt Ltd<br />
+<sub>Feb 2022 – Jul 2023</sub>
+
+- Deployed iOS and Android apps and resolved Flutter design issues
+- Customized WordPress themes and ran Google Search and Meta ads
+
+<details>
+<summary><b>Education and certifications</b></summary>
+<br />
+
+- **Bachelor in Computer Application**, Tribhuvan University, D.A.V. College (2018 – 2023)
+- **Meta Marketing Science Certification**
+- **Data Analytics for Business with Tableau**
+
+</details>
+
+<br />
+
+---
+
+<p align="center">
+  <b>Have a product to build or numbers to make sense of?</b><br />
+  <a href="https://ishwortamang.com.np">ishwortamang.com.np</a> · <a href="mailto:ishwortamang980@gmail.com">ishwortamang980@gmail.com</a>
+</p>
